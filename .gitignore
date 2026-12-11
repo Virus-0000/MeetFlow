@@ -1,0 +1,15 @@
+# Ignore everything by default
+/*
+
+# Allow public project documentation
+!/.gitignore
+!/README.md
+
+# Allow deployment scripts
+!/scripts/
+/scripts/*
+!/scripts/start-meetflow.sh
+!/scripts/stop-meetflow.sh
+
+# macOS system files
+.DS_Store
